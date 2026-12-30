@@ -1,0 +1,301 @@
+customer_id,customer_name,segment,region
+C001,Ananya Sharma,Corporate,South
+C002,Sneha Nair,Consumer,East
+C003,Rohan Das,Home Office,South
+C004,Aarav Reddy,Consumer,South
+C005,Aarav Singh,Consumer,East
+C006,Divya Iyer,Home Office,East
+C007,Vikram Sharma,Consumer,North
+C008,Rahul Gowda,Consumer,South
+C009,Rahul Reddy,Consumer,North
+C010,Ananya Patel,Corporate,East
+C011,Vikram Sharma,Home Office,East
+C012,Ananya Rao,Consumer,East
+C013,Priya Joshi,Corporate,East
+C014,Arjun Menon,Consumer,South
+C015,Sneha Gowda,Consumer,South
+C016,Ananya Rao,Corporate,North
+C017,Kavya Nair,Corporate,West
+C018,Arjun Joshi,Corporate,South
+C019,Meera Singh,Consumer,South
+C020,Suresh Rao,Corporate,East
+C021,Sneha Joshi,Corporate,South
+C022,Sneha Sharma,Corporate,North
+C023,Vikram Reddy,Consumer,East
+C024,Rahul Iyer,Home Office,North
+C025,Suresh Nair,Corporate,South
+C026,Sneha Menon,Corporate,East
+C027,Divya Das,Home Office,West
+C028,Sneha Nair,Home Office,South
+C029,Diya Reddy,Consumer,South
+C030,Divya Das,Consumer,North
+C031,Manoj Das,Home Office,East
+C032,Vikram Singh,Consumer,South
+C033,Vikram Joshi,Corporate,South
+C034,Priya Rao,Consumer,North
+C035,Aarav Menon,Corporate,East
+C036,Meera Singh,Consumer,West
+C037,Arjun Nair,Corporate,South
+C038,Aarav Das,Corporate,North
+C039,Aarav Reddy,Corporate,West
+C040,Sneha Sharma,Consumer,East
+C041,Rohan Reddy,Home Office,South
+C042,Karthik Nair,Home Office,East
+C043,Meera Gowda,Home Office,South
+C044,Arjun Menon,Corporate,North
+C045,Kavya Kumar,Home Office,South
+C046,Sneha Iyer,Consumer,West
+C047,Aarav Das,Consumer,East
+C048,Sneha Sharma,Consumer,South
+C049,Sneha Reddy,Consumer,West
+C050,Rohan Singh,Consumer,West
+C051,Lakshmi Iyer,Consumer,East
+C052,Lakshmi Iyer,Home Office,North
+C053,Arjun Reddy,Consumer,North
+C054,Kavya Rao,Home Office,North
+C055,Diya Joshi,Consumer,South
+C056,Manoj Menon,Corporate,South
+C057,Sneha Iyer,Consumer,East
+C058,Suresh Nair,Home Office,South
+C059,Vikram Kumar,Consumer,South
+C060,Suresh Singh,Consumer,South
+C061,Aarav Reddy,Consumer,South
+C062,Divya Kumar,Home Office,South
+C063,Manoj Sharma,Consumer,North
+C064,Aarav Rao,Corporate,North
+C065,Priya Rao,Home Office,South
+C066,Arjun Gowda,Consumer,South
+C067,Diya Menon,Corporate,South
+C068,Diya Das,Home Office,East
+C069,Meera Sharma,Consumer,South
+C070,Rohan Das,Consumer,South
+C071,Manoj Reddy,Consumer,East
+C072,Diya Das,Consumer,North
+C073,Rahul Gowda,Consumer,West
+C074,Sneha Gowda,Home Office,South
+C075,Priya Kumar,Corporate,South
+C076,Aarav Kumar,Consumer,South
+C077,Arjun Singh,Corporate,South
+C078,Kavya Reddy,Consumer,West
+C079,Priya Nair,Home Office,East
+C080,Priya Das,Consumer,East
+C081,Priya Joshi,Consumer,South
+C082,Vikram Reddy,Consumer,East
+C083,Karthik Gowda,Corporate,East
+C084,Arjun Menon,Corporate,South
+C085,Vikram Singh,Home Office,West
+C086,Diya Reddy,Home Office,West
+C087,Diya Sharma,Corporate,South
+C088,Vikram Nair,Home Office,East
+C089,Divya Singh,Consumer,South
+C090,Rohan Menon,Consumer,East
+C091,Diya Patel,Consumer,North
+C092,Karthik Sharma,Corporate,West
+C093,Diya Patel,Consumer,South
+C094,Ananya Patel,Home Office,East
+C095,Karthik Iyer,Consumer,South
+C096,Divya Sharma,Consumer,West
+C097,Divya Joshi,Consumer,West
+C098,Meera Menon,Consumer,North
+C099,Diya Kumar,Consumer,South
+C100,Suresh Patel,Corporate,South
+C101,Sneha Sharma,Consumer,North
+C102,Rahul Gowda,Consumer,West
+C103,Kavya Joshi,Home Office,East
+C104,Rahul Sharma,Consumer,West
+C105,Meera Das,Corporate,South
+C106,Ananya Das,Home Office,West
+C107,Rahul Rao,Consumer,North
+C108,Arjun Gowda,Consumer,North
+C109,Aarav Singh,Consumer,West
+C110,Divya Reddy,Corporate,East
+C111,Rahul Joshi,Consumer,West
+C112,Priya Joshi,Home Office,West
+C113,Manoj Menon,Corporate,East
+C114,Karthik Iyer,Home Office,North
+C115,Meera Das,Corporate,North
+C116,Aarav Gowda,Corporate,South
+C117,Divya Das,Corporate,North
+C118,Suresh Kumar,Consumer,East
+C119,Lakshmi Menon,Consumer,South
+C120,Priya Singh,Corporate,South
+C121,Sneha Joshi,Corporate,South
+C122,Arjun Nair,Consumer,South
+C123,Sneha Kumar,Consumer,North
+C124,Divya Joshi,Consumer,North
+C125,Lakshmi Rao,Consumer,South
+C126,Aarav Reddy,Home Office,South
+C127,Meera Menon,Home Office,South
+C128,Sneha Reddy,Home Office,South
+C129,Suresh Joshi,Corporate,North
+C130,Divya Singh,Home Office,South
+C131,Lakshmi Kumar,Corporate,South
+C132,Vikram Singh,Home Office,South
+C133,Vikram Kumar,Consumer,West
+C134,Sneha Gowda,Corporate,West
+C135,Rohan Nair,Consumer,South
+C136,Manoj Menon,Consumer,South
+C137,Rohan Rao,Home Office,West
+C138,Suresh Rao,Consumer,South
+C139,Divya Rao,Consumer,East
+C140,Manoj Kumar,Consumer,West
+C141,Priya Rao,Home Office,East
+C142,Sneha Kumar,Consumer,West
+C143,Divya Kumar,Consumer,North
+C144,Rahul Joshi,Home Office,South
+C145,Suresh Nair,Consumer,North
+C146,Aarav Reddy,Home Office,South
+C147,Suresh Nair,Consumer,West
+C148,Manoj Patel,Consumer,North
+C149,Rahul Patel,Home Office,West
+C150,Divya Gowda,Consumer,North
+C151,Aarav Menon,Consumer,West
+C152,Sneha Joshi,Consumer,South
+C153,Aarav Iyer,Consumer,South
+C154,Karthik Iyer,Consumer,North
+C155,Ananya Das,Consumer,North
+C156,Vikram Patel,Consumer,East
+C157,Ananya Nair,Corporate,South
+C158,Aarav Gowda,Home Office,North
+C159,Arjun Reddy,Consumer,South
+C160,Priya Joshi,Consumer,East
+C161,Diya Patel,Home Office,West
+C162,Rohan Singh,Corporate,South
+C163,Divya Kumar,Consumer,North
+C164,Kavya Joshi,Home Office,South
+C165,Divya Nair,Corporate,East
+C166,Lakshmi Kumar,Home Office,East
+C167,Vikram Patel,Consumer,South
+C168,Vikram Kumar,Consumer,North
+C169,Manoj Patel,Consumer,North
+C170,Rahul Nair,Home Office,South
+C171,Kavya Gowda,Corporate,West
+C172,Vikram Singh,Consumer,East
+C173,Arjun Reddy,Consumer,North
+C174,Lakshmi Singh,Consumer,North
+C175,Lakshmi Kumar,Consumer,South
+C176,Priya Iyer,Home Office,South
+C177,Priya Joshi,Corporate,North
+C178,Kavya Rao,Corporate,West
+C179,Suresh Gowda,Corporate,West
+C180,Sneha Reddy,Consumer,West
+C181,Ananya Menon,Consumer,South
+C182,Arjun Menon,Home Office,West
+C183,Priya Reddy,Consumer,West
+C184,Sneha Patel,Consumer,West
+C185,Aarav Menon,Consumer,West
+C186,Diya Sharma,Corporate,South
+C187,Lakshmi Reddy,Consumer,East
+C188,Priya Kumar,Home Office,North
+C189,Rahul Nair,Consumer,West
+C190,Lakshmi Reddy,Consumer,North
+C191,Lakshmi Reddy,Consumer,South
+C192,Karthik Das,Corporate,South
+C193,Sneha Reddy,Home Office,East
+C194,Sneha Singh,Home Office,North
+C195,Suresh Gowda,Home Office,West
+C196,Diya Das,Consumer,South
+C197,Arjun Gowda,Consumer,South
+C198,Sneha Nair,Consumer,South
+C199,Aarav Rao,Home Office,East
+C200,Lakshmi Gowda,Consumer,South
+C201,Priya Menon,Corporate,North
+C202,Rohan Joshi,Consumer,West
+C203,Arjun Rao,Consumer,East
+C204,Sneha Joshi,Consumer,West
+C205,Karthik Reddy,Consumer,South
+C206,Priya Das,Corporate,North
+C207,Ananya Kumar,Corporate,North
+C208,Vikram Singh,Home Office,North
+C209,Rohan Das,Consumer,North
+C210,Rahul Das,Corporate,South
+C211,Rohan Iyer,Consumer,West
+C212,Diya Nair,Home Office,East
+C213,Suresh Gowda,Consumer,East
+C214,Divya Joshi,Home Office,South
+C215,Lakshmi Patel,Home Office,West
+C216,Rahul Joshi,Consumer,South
+C217,Rahul Rao,Home Office,West
+C218,Manoj Singh,Consumer,North
+C219,Rohan Patel,Corporate,West
+C220,Ananya Rao,Consumer,East
+C221,Suresh Rao,Consumer,South
+C222,Kavya Das,Home Office,North
+C223,Diya Iyer,Corporate,East
+C224,Karthik Gowda,Home Office,North
+C225,Ananya Sharma,Consumer,South
+C226,Priya Singh,Consumer,East
+C227,Divya Reddy,Consumer,South
+C228,Suresh Reddy,Consumer,North
+C229,Priya Singh,Corporate,North
+C230,Lakshmi Kumar,Consumer,North
+C231,Karthik Rao,Consumer,East
+C232,Karthik Reddy,Corporate,North
+C233,Rahul Singh,Corporate,South
+C234,Priya Menon,Corporate,East
+C235,Lakshmi Nair,Home Office,East
+C236,Lakshmi Patel,Corporate,East
+C237,Manoj Kumar,Corporate,South
+C238,Sneha Das,Home Office,South
+C239,Divya Sharma,Corporate,North
+C240,Manoj Rao,Consumer,North
+C241,Diya Nair,Corporate,South
+C242,Suresh Reddy,Home Office,South
+C243,Karthik Rao,Consumer,South
+C244,Lakshmi Gowda,Corporate,East
+C245,Manoj Joshi,Consumer,West
+C246,Manoj Patel,Home Office,East
+C247,Diya Das,Consumer,South
+C248,Priya Iyer,Consumer,North
+C249,Ananya Joshi,Consumer,North
+C250,Meera Menon,Corporate,South
+C251,Diya Patel,Consumer,West
+C252,Kavya Patel,Home Office,South
+C253,Sneha Singh,Home Office,East
+C254,Meera Nair,Consumer,South
+C255,Manoj Das,Consumer,North
+C256,Karthik Iyer,Home Office,West
+C257,Suresh Gowda,Consumer,North
+C258,Priya Joshi,Consumer,South
+C259,Suresh Patel,Corporate,North
+C260,Vikram Kumar,Corporate,South
+C261,Manoj Kumar,Consumer,South
+C262,Manoj Das,Corporate,East
+C263,Priya Menon,Corporate,South
+C264,Manoj Gowda,Consumer,East
+C265,Diya Das,Home Office,West
+C266,Sneha Das,Corporate,South
+C267,Arjun Das,Corporate,South
+C268,Ananya Joshi,Consumer,West
+C269,Suresh Sharma,Corporate,South
+C270,Rohan Gowda,Corporate,North
+C271,Meera Iyer,Consumer,East
+C272,Kavya Singh,Corporate,South
+C273,Vikram Kumar,Corporate,West
+C274,Ananya Kumar,Consumer,South
+C275,Sneha Joshi,Home Office,East
+C276,Kavya Reddy,Home Office,South
+C277,Vikram Singh,Consumer,North
+C278,Kavya Joshi,Corporate,East
+C279,Manoj Joshi,Corporate,South
+C280,Sneha Kumar,Consumer,East
+C281,Rahul Das,Consumer,South
+C282,Suresh Menon,Corporate,North
+C283,Ananya Nair,Consumer,South
+C284,Priya Kumar,Consumer,South
+C285,Sneha Singh,Consumer,North
+C286,Suresh Patel,Home Office,East
+C287,Karthik Rao,Consumer,North
+C288,Divya Gowda,Consumer,West
+C289,Arjun Kumar,Home Office,South
+C290,Kavya Reddy,Corporate,East
+C291,Kavya Sharma,Home Office,West
+C292,Arjun Reddy,Home Office,South
+C293,Arjun Joshi,Consumer,South
+C294,Rahul Iyer,Consumer,East
+C295,Arjun Reddy,Consumer,East
+C296,Arjun Iyer,Corporate,South
+C297,Aarav Gowda,Consumer,South
+C298,Vikram Nair,Consumer,South
+C299,Karthik Sharma,Corporate,South
+C300,Rahul Sharma,Consumer,West

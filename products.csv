@@ -1,0 +1,61 @@
+product_id,product_name,category,sub_category
+P001,Phones Model A,Technology,Phones
+P002,Phones Model B,Technology,Phones
+P003,Phones Model C,Technology,Phones
+P004,Phones Model D,Technology,Phones
+P005,Phones Model E,Technology,Phones
+P006,Phones Model F,Technology,Phones
+P007,Laptops Model A,Technology,Laptops
+P008,Laptops Model B,Technology,Laptops
+P009,Laptops Model C,Technology,Laptops
+P010,Laptops Model D,Technology,Laptops
+P011,Laptops Model E,Technology,Laptops
+P012,Laptops Model F,Technology,Laptops
+P013,Accessories Model A,Technology,Accessories
+P014,Accessories Model B,Technology,Accessories
+P015,Accessories Model C,Technology,Accessories
+P016,Accessories Model D,Technology,Accessories
+P017,Accessories Model E,Technology,Accessories
+P018,Accessories Model F,Technology,Accessories
+P019,Chairs Model A,Furniture,Chairs
+P020,Chairs Model B,Furniture,Chairs
+P021,Chairs Model C,Furniture,Chairs
+P022,Chairs Model D,Furniture,Chairs
+P023,Chairs Model E,Furniture,Chairs
+P024,Chairs Model F,Furniture,Chairs
+P025,Tables Model A,Furniture,Tables
+P026,Tables Model B,Furniture,Tables
+P027,Tables Model C,Furniture,Tables
+P028,Tables Model D,Furniture,Tables
+P029,Tables Model E,Furniture,Tables
+P030,Tables Model F,Furniture,Tables
+P031,Bookcases Model A,Furniture,Bookcases
+P032,Bookcases Model B,Furniture,Bookcases
+P033,Bookcases Model C,Furniture,Bookcases
+P034,Bookcases Model D,Furniture,Bookcases
+P035,Bookcases Model E,Furniture,Bookcases
+P036,Bookcases Model F,Furniture,Bookcases
+P037,Paper Model A,Office Supplies,Paper
+P038,Paper Model B,Office Supplies,Paper
+P039,Paper Model C,Office Supplies,Paper
+P040,Paper Model D,Office Supplies,Paper
+P041,Paper Model E,Office Supplies,Paper
+P042,Paper Model F,Office Supplies,Paper
+P043,Binders Model A,Office Supplies,Binders
+P044,Binders Model B,Office Supplies,Binders
+P045,Binders Model C,Office Supplies,Binders
+P046,Binders Model D,Office Supplies,Binders
+P047,Binders Model E,Office Supplies,Binders
+P048,Binders Model F,Office Supplies,Binders
+P049,Pens Model A,Office Supplies,Pens
+P050,Pens Model B,Office Supplies,Pens
+P051,Pens Model C,Office Supplies,Pens
+P052,Pens Model D,Office Supplies,Pens
+P053,Pens Model E,Office Supplies,Pens
+P054,Pens Model F,Office Supplies,Pens
+P055,Storage Model A,Office Supplies,Storage
+P056,Storage Model B,Office Supplies,Storage
+P057,Storage Model C,Office Supplies,Storage
+P058,Storage Model D,Office Supplies,Storage
+P059,Storage Model E,Office Supplies,Storage
+P060,Storage Model F,Office Supplies,Storage

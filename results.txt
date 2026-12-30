@@ -1,0 +1,90 @@
+1. Business summary
+orders  line_items  total_sales  total_profit  profit_margin_pct
+------  ----------  -----------  ------------  -----------------
+4000    9964        172210378.0  14290164.0    8.3              
+
+2. Sales and profit by region (JOIN + GROUP BY)
+region  total_sales  total_profit
+------  -----------  ------------
+South   63811165.0   5305497.0   
+East    38076918.0   3251634.0   
+North   37834156.0   3007792.0   
+West    32488140.0   2725242.0   
+
+3. Profit by sub-category, weakest first (CTE)
+category         sub_category  sales       profit      margin_pct
+---------------  ------------  ----------  ----------  ----------
+Furniture        Tables        15311457.0  -2606337.0  -17.0     
+Office Supplies  Binders       656459.0    189610.0    28.9      
+Office Supplies  Pens          506396.0    202774.0    40.0      
+Office Supplies  Paper         1003713.0   342531.0    34.1      
+Office Supplies  Storage       3757605.0   830121.0    22.1      
+Furniture        Bookcases     11401100.0  839255.0    7.4       
+Technology       Accessories   3936216.0   1133195.0   28.8      
+Furniture        Chairs        15193039.0  1560981.0   10.3      
+Technology       Phones        35378242.0  5389676.0   15.2      
+Technology       Laptops       85066153.0  6408360.0   7.5       
+
+4. Top 5 customers by sales
+customer_id  customer_name  segment      total_sales
+-----------  -------------  -----------  -----------
+C291         Kavya Sharma   Home Office  1579902.0  
+C281         Rahul Das      Consumer     1257052.0  
+C079         Priya Nair     Home Office  1201965.0  
+C196         Diya Das       Consumer     1153291.0  
+C268         Ananya Joshi   Consumer     1147392.0  
+
+5. Last 12 months, with growth over the previous month (window function LAG)
+month    sales      growth_pct
+-------  ---------  ----------
+2025-12  9759218.0  24.3      
+2025-11  7848703.0  57.5      
+2025-10  4984539.0  -16.1     
+2025-09  5940680.0  59.9      
+2025-08  3716202.0  -18.3     
+2025-07  4549436.0  5.5       
+2025-06  4313613.0  -6.8      
+2025-05  4630031.0  30.7      
+2025-04  3541280.0  -13.2     
+2025-03  4080638.0  20.7      
+2025-02  3379662.0  72.6      
+2025-01  1958206.0  -79.7     
+
+6. Effect of discount on profit (CASE)
+discount_band  line_items  total_profit  avg_profit_per_line
+-------------  ----------  ------------  -------------------
+0%             4006        14117877.0    3524.0             
+1-10%          2710        4552978.0     1680.0             
+11-20%         1923        -208711.0     -109.0             
+21-30%         1066        -2730331.0    -2561.0            
+Over 30%       259         -1441650.0    -5566.0            
+
+7. Top 3 products in each category (RANK with PARTITION BY)
+category         rank_in_category  product_name     profit   
+---------------  ----------------  ---------------  ---------
+Furniture        1                 Chairs Model D   442238.0 
+Furniture        2                 Chairs Model B   357002.0 
+Furniture        3                 Chairs Model C   296148.0 
+Office Supplies  1                 Storage Model D  216580.0 
+Office Supplies  2                 Storage Model C  178757.0 
+Office Supplies  3                 Storage Model F  173938.0 
+Technology       1                 Laptops Model F  1747673.0
+Technology       2                 Laptops Model D  1469904.0
+Technology       3                 Phones Model F   1232105.0
+
+8. Top 10 loss-making products (HAVING)
+product_name    sub_category  total_profit
+--------------  ------------  ------------
+Tables Model A  Tables        -585840.0   
+Tables Model E  Tables        -553201.0   
+Tables Model D  Tables        -552758.0   
+Tables Model F  Tables        -424810.0   
+Tables Model C  Tables        -299040.0   
+Tables Model B  Tables        -190688.0   
+
+9. Average order value by customer segment
+segment      orders  avg_order_value
+-----------  ------  ---------------
+Consumer     2013    44596.0        
+Home Office  966     42607.0        
+Corporate    1021    40431.0        
